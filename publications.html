@@ -72,7 +72,7 @@
 
   <main>
 
-    <section id="journal-int">
+    <section id="journal-int" data-visible-en="true" data-visible-ja="true">
       <h2 data-i18n="pub.intl-journal">Peer-Reviewed International Journal Papers</h2>
       <ol id="IntJournalList" class="biblist"></ol>
     </section>
@@ -81,12 +81,17 @@
       <h1>Peer-Reviewed International Journal Papers (Under Review)</h2>
       <ol id="IntJournalListUR" class="biblist"></ol> -->
 
-    <section id="journal-jpn">
+    <section id="journal-jpn" data-visible-en="false" data-visible-ja="true">
       <h2 data-i18n="pub.jpn-journal">Peer-Reviewed Japanese Journal Papers</h2>
       <ol id="JpnJournalList" class="biblist"></ol>
     </section>
 
-    <section id="conf-intl">
+    <section id="journal-dom-en" data-visible-en="true" data-visible-ja="false">
+      <h2 data-i18n="pub.domestic-journal">Peer-Reviewed Domestic Journal Papers</h2>
+      <ol id="DomesticJournalEnList" class="biblist"></ol>
+    </section>
+
+    <section id="conf-intl" data-visible-en="true" data-visible-ja="true">
       <h2 data-i18n="pub.intl-conf">Peer-Reviewed International Conferences</h2>
       <ol id="IntConfList" class="biblist"></ol>
     </section>
@@ -96,12 +101,12 @@
       <ol id="JpnConfList" class="biblist"></ol>
     </section> -->
 
-    <section id="pre-dom">
+    <section id="pre-dom" data-visible-en="false" data-visible-ja="true">
       <h2 data-i18n="pub.jpn-oral">Oral Presentation without Review (in Japanese)</h2>
       <ol id="JpnPreList" class="biblist"></ol>
     </section>
 
-    <section id="other-outputs">
+    <section id="other-outputs" data-visible-en="false" data-visible-ja="true">
       <h2 data-i18n="pub.other-outputs">Other Public Outputs (in Japanese)</h2>
       <ol id="OtherOutputList" class="biblist"></ol>
     </section>
@@ -254,7 +259,7 @@ async function renderBibliographies(sections, bibUrl = 'ref.bib') {
 
 renderBibliographies([
   { listId: 'IntJournalList', keyword: 'journal-int' },
-  { listId: 'IntJournalList', keyword: 'journal-jpn-en' },
+  { listId: 'DomesticJournalEnList', keyword: 'journal-jpn-en' },
   { listId: 'JpnJournalList', keyword: 'journal-jpn' },
   { listId: 'IntConfList', keyword: 'conference-international' },
   { listId: 'JpnPreList', keyword: 'presentation-domestic' },
@@ -293,6 +298,7 @@ renderBibliographies([
       "hero.name": "Takahiro Matsunaga",
       "pub.intl-journal": "Peer-Reviewed International Journal Papers",
       "pub.jpn-journal": "Peer-Reviewed Japanese Journal Papers",
+      "pub.domestic-journal": "Peer-Reviewed Domestic Journal Papers",
       "pub.intl-conf": "Peer-Reviewed International Conferences",
       "pub.jpn-oral": "Oral Presentation without Review (in Japanese)",
       "pub.other-outputs": "Other Public Outputs (in Japanese)",
@@ -303,6 +309,7 @@ renderBibliographies([
       "hero.name": "Takahiro Matsunaga",
       "pub.intl-journal": "査読付き国際論文誌",
       "pub.jpn-journal": "査読付き国内論文誌",
+      "pub.domestic-journal": "査読付き国内論文誌（英語表記）",
       "pub.intl-conf": "査読付き国際会議",
       "pub.jpn-oral": "口頭発表（査読なし・国内）",
       "pub.other-outputs": "その他の公開成果物",
@@ -311,6 +318,9 @@ renderBibliographies([
 
   function applyLang(lang) {
     document.documentElement.setAttribute('lang', lang);
+    document.querySelectorAll('[data-visible-en]').forEach(section => {
+      section.hidden = section.dataset[lang === 'ja' ? 'visibleJa' : 'visibleEn'] !== 'true';
+    });
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
       if (I18N[lang] && I18N[lang][key]) el.textContent = I18N[lang][key];
