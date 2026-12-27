@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.1-u1.30-230214-2.6 (utf8.uptex) (TeX Live 2024) (preloaded format=uplatex 2024.12.28)  27 DEC 2026 11:09
+This is e-upTeX, Version 3.141592653-p4.1.1-u1.30-230214-2.6 (utf8.uptex) (TeX Live 2024) (preloaded format=uplatex 2024.12.28)  27 DEC 2026 11:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -560,6 +560,13 @@ Package biblatex Info: ... file 'cv.bbl' found.
 (./cv.bbl
 
 Package biblatex Warning: Biber reported the following issues
+(biblatex)                with 'matsunaga_hato_2026_hksts_presentation':
+(biblatex)                - inproceedings entry 'matsunaga_hato_2026_hksts_pres
+entation' (../ref.bib): Invalid format 'Dec, 2026' of date field 'date' - ignor
+ing.
+
+
+Package biblatex Warning: Biber reported the following issues
 (biblatex)                with 'matsunaga_hato_2026_trb':
 (biblatex)                - inproceedings entry 'matsunaga_hato_2026_trb' (../r
 ef.bib): Invalid format 'Jan, 2026' of date field 'date' - ignoring.
@@ -661,17 +668,11 @@ LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
 LaTeX Warning: Empty bibliography on input line 89.
 
 
-LaTeX Warning: Empty bibliography on input line 92.
+LaTeX Warning: Empty bibliography on input line 93.
 
 
 
-[2]
-
-LaTeX Warning: Empty bibliography on input line 95.
-
-
-
-[3] (./cv.aux)
+[2] (./cv.aux)
  ***********
 pLaTeX2e <2023-02-14u04>+1, based on
 LaTeX2e <2024-11-01> patch level 1
@@ -684,12 +685,12 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 16204 strings out of 473912
- 291248 string characters out of 5733076
- 1121154 words of memory out of 5000000
- 39303 multiletter control sequences out of 15000+600000
+ 16168 strings out of 473912
+ 289369 string characters out of 5733076
+ 1121491 words of memory out of 5000000
+ 39267 multiletter control sequences out of 15000+600000
  565473 words of font info for 77 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 72i,5n,81p,691b,1512s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,5n,81p,691b,1438s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on cv.dvi (3 pages, 15044 bytes).
+Output written on cv.dvi (2 pages, 11108 bytes).
