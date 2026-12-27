@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.1-u1.30-230214-2.6 (utf8.uptex) (TeX Live 2024) (preloaded format=uplatex 2024.12.28)  7 MAR 2026 16:13
+This is e-upTeX, Version 3.141592653-p4.1.1-u1.30-230214-2.6 (utf8.uptex) (TeX Live 2024) (preloaded format=uplatex 2024.12.28)  27 DEC 2026 11:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -483,29 +483,29 @@ Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
 (./cv.aux)
 \openout1 = `cv.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for JY2/mc/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for JT2/mc/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-Package hyperref Info: Link coloring OFF on input line 36.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for JY2/mc/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for JT2/mc/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+Package hyperref Info: Link coloring OFF on input line 38.
  (./cv.out) (./cv.out)
 \@outlinefile=\write4
 \openout4 = `cv.out'.
@@ -566,6 +566,12 @@ ef.bib): Invalid format 'Jan, 2026' of date field 'date' - ignoring.
 
 
 Package biblatex Warning: Biber reported the following issues
+(biblatex)                with 'matsunaga_hato_2026_heart':
+(biblatex)                - inproceedings entry 'matsunaga_hato_2026_heart' (..
+/ref.bib): Invalid format 'Sep, 2026' of date field 'date' - ignoring.
+
+
+Package biblatex Warning: Biber reported the following issues
 (biblatex)                with 'matsunaga_hato_2025_hksts':
 (biblatex)                - inproceedings entry 'matsunaga_hato_2025_hksts' (..
 /ref.bib): Invalid format 'Dec, 2025' of date field 'date' - ignoring.
@@ -592,64 +598,60 @@ ntation' (../ref.bib): Invalid format 'Sep, 2024' of date field 'date' - ignori
 ng.
 
 )
-Package biblatex Info: Reference section=0 on input line 36.
-Package biblatex Info: Reference segment=0 on input line 36.
+Package biblatex Info: Reference section=0 on input line 38.
+Package biblatex Info: Reference segment=0 on input line 38.
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 15.9785pt on input line 39.
+(Font)              scaled to size 15.9785pt on input line 41.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 15.9785pt on input line 39.
+(Font)              scaled to size 15.9785pt on input line 41.
 LaTeX Font Info:    Font shape `JT2/mc/bx/n' in size <10> not available
-(Font)              Font shape `JT2/gt/m/n' tried instead on input line 40.
+(Font)              Font shape `JT2/gt/m/n' tried instead on input line 42.
 LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 40.
+(Font)              scaled to size 9.24683pt on input line 42.
 LaTeX Font Info:    Font shape `JY2/mc/bx/n' in size <10> not available
-(Font)              Font shape `JY2/gt/m/n' tried instead on input line 40.
+(Font)              Font shape `JY2/gt/m/n' tried instead on input line 42.
 LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 40.
+(Font)              scaled to size 9.24683pt on input line 42.
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 13.31541pt on input line 43.
+(Font)              scaled to size 13.31541pt on input line 45.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 13.31541pt on input line 43.
+(Font)              scaled to size 13.31541pt on input line 45.
 LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 13.31541pt on input line 43.
+(Font)              scaled to size 13.31541pt on input line 45.
 LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 13.31541pt on input line 43.
+(Font)              scaled to size 13.31541pt on input line 45.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 52.
+(Font)              <7> on input line 54.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 52.
+(Font)              <5> on input line 54.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 6.47278pt on input line 52.
+(Font)              scaled to size 6.47278pt on input line 54.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 4.62341pt on input line 52.
+(Font)              scaled to size 4.62341pt on input line 54.
 LaTeX Font Info:    Font shape `JT2/mc/bx/it' in size <10> not available
-(Font)              Font shape `JT2/gt/m/n' tried instead on input line 55.
+(Font)              Font shape `JT2/gt/m/n' tried instead on input line 57.
 LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 55.
+(Font)              scaled to size 9.24683pt on input line 57.
 LaTeX Font Info:    Font shape `JY2/mc/bx/it' in size <10> not available
-(Font)              Font shape `JY2/gt/m/n' tried instead on input line 55.
+(Font)              Font shape `JY2/gt/m/n' tried instead on input line 57.
 LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 55.
+(Font)              scaled to size 9.24683pt on input line 57.
 LaTeX Font Info:    Font shape `JT2/gt/m/it' in size <10> not available
-(Font)              Font shape `JT2/gt/m/n' tried instead on input line 85.
+(Font)              Font shape `JT2/gt/m/n' tried instead on input line 87.
 LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 85.
+(Font)              scaled to size 9.24683pt on input line 87.
 LaTeX Font Info:    Font shape `JY2/gt/m/it' in size <10> not available
-(Font)              Font shape `JY2/gt/m/n' tried instead on input line 85.
+(Font)              Font shape `JY2/gt/m/n' tried instead on input line 87.
 LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 85.
+(Font)              scaled to size 9.24683pt on input line 87.
 LaTeX Font Info:    Font shape `JT2/mc/m/sc' in size <10> not available
-(Font)              Font shape `JT2/mc/m/n' tried instead on input line 85.
+(Font)              Font shape `JT2/mc/m/n' tried instead on input line 87.
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 85.
+(Font)              scaled to size 9.24683pt on input line 87.
 LaTeX Font Info:    Font shape `JY2/mc/m/sc' in size <10> not available
-(Font)              Font shape `JY2/mc/m/n' tried instead on input line 85.
+(Font)              Font shape `JY2/mc/m/n' tried instead on input line 87.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 9.24683pt on input line 85.
-
-
-LaTeX Warning: Empty bibliography on input line 86.
-
+(Font)              scaled to size 9.24683pt on input line 87.
 
 
 [1
@@ -659,11 +661,17 @@ LaTeX Warning: Empty bibliography on input line 86.
 LaTeX Warning: Empty bibliography on input line 89.
 
 
-LaTeX Warning: Empty bibliography on input line 91.
+LaTeX Warning: Empty bibliography on input line 92.
 
 
 
-[2] (./cv.aux)
+[2]
+
+LaTeX Warning: Empty bibliography on input line 95.
+
+
+
+[3] (./cv.aux)
  ***********
 pLaTeX2e <2023-02-14u04>+1, based on
 LaTeX2e <2024-11-01> patch level 1
@@ -676,12 +684,12 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 16158 strings out of 473912
- 288805 string characters out of 5733076
- 1120478 words of memory out of 5000000
- 39257 multiletter control sequences out of 15000+600000
+ 16204 strings out of 473912
+ 291248 string characters out of 5733076
+ 1121154 words of memory out of 5000000
+ 39303 multiletter control sequences out of 15000+600000
  565473 words of font info for 77 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 72i,5n,81p,691b,1516s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,5n,81p,691b,1512s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on cv.dvi (2 pages, 10864 bytes).
+Output written on cv.dvi (3 pages, 15044 bytes).

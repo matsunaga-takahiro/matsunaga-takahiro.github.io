@@ -25,6 +25,7 @@
 \defbibfilter{journal-int}{\keyword{journal-int}}
 \defbibfilter{journal-int-ur}{\keyword{journal-int-ur}}
 \defbibfilter{journal-dom}{\keyword{journal-jpn}}
+\defbibfilter{journal-dom-en}{\keyword{journal-jpn-en}}
 
 \defbibfilter{conf-intl}{\keyword{conference-international}}
 \defbibfilter{conf-dom}{\keyword{conference-domestic}}
@@ -84,11 +85,11 @@ Department of Civil Engineering, the University of Tokyo
 \nocite{*}
 
 \printbibliography[filter=journal-int,    title={Peer-Reviewed International Journal Papers},                 resetnumbers=true]
+\printbibliography[filter=journal-dom-en,title={Domestic Journal Papers},                                      resetnumbers=true]
 \printbibliography[filter=journal-int-ur, title={Peer-Reviewed International Journal Papers (Under Review)},  resetnumbers=true]
 \printbibliography[filter=journal-dom,    title={Peer-Reviewed National Journal Papers (in Japanese)},        resetnumbers=true]
 \printbibliography[filter=conf-intl,      title={Peer-Reviewed International Conferences},                    resetnumbers=true]
 \printbibliography[filter=conf-dom,       title={Peer-Reviewed National Conferences (in Japanese)},           resetnumbers=true]
-\printbibliography[filter=pre-dom,        title={Oral Presentation without Review (in Japanese)},             resetnumbers=true]
 \printbibliography[filter=grant,          title={Grants},                                                     resetnumbers=true]
 \printbibliography[filter=award,          title={Awards},                                                     resetnumbers=true]
 \printbibliography[filter=fellowship,     title={Fellowships},                                               resetnumbers=true]

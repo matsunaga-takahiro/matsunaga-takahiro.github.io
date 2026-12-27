@@ -1,0 +1,100 @@
+%=== cv.tex （uplatex + dvipdfmx + biblatex[backend=bibtex] 最小例） ===
+\documentclass[uplatex,a4paper,10pt,dvipdfmx]{jsarticle}
+
+% 和文 & dvipdfmx 環境の基本
+\usepackage[dvipdfmx]{graphicx}
+\usepackage[dvipdfmx,bookmarks=true]{hyperref}
+\usepackage{geometry}
+\geometry{margin=20mm}
+
+% \usepackage[backend=biber,style=numeric,sorting=ydnt,maxbibnames=99]{biblatex}
+% ここを変更
+\usepackage[
+  backend=biber,
+  style=numeric,
+  sorting=ydnt,
+  maxbibnames=99,
+  defernumbers=true % ← 追加：番号付けを出力時に遅延
+]{biblatex}
+
+% 参照する .bib（相対パスは環境に合わせて）
+\addbibresource{../ref.bib}
+
+
+% ---- フィルタ ----
+\defbibfilter{journal-int}{\keyword{journal-int}}
+\defbibfilter{journal-int-ur}{\keyword{journal-int-ur}}
+\defbibfilter{journal-dom}{\keyword{journal-jpn}}
+\defbibfilter{journal-dom-en}{\keyword{journal-jpn-en}}
+
+\defbibfilter{conf-intl}{\keyword{conference-international}}
+\defbibfilter{conf-dom}{\keyword{conference-domestic}}
+\defbibfilter{pre-dom}{\keyword{presentation-domestic}}
+
+\defbibfilter{award}{\keyword{award}}
+\defbibfilter{grant}{\keyword{grant} or \type{grant}}
+\defbibfilter{fellowship}{\keyword{fellowship} or \type{fellowship}}
+\defbibfilter{other-output}{\keyword{other-output}}
+\begin{document}
+
+\begin{center}
+  {\LARGE Takahiro Matsunaga}\\[2mm] 
+  \textbf{履歴書}\\
+\end{center}
+
+\section*{基本情報}
+\textbf{氏名}: 松永 隆宏\\
+\quad
+\textbf{所属}: 東京大学大学院 工学系研究科 社会基盤学専攻 \\
+\quad
+\textbf{住所}: 〒113-8656 東京都文京区本郷7-3-1\\
+\quad
+\textbf{メール}: matsunaga@bin.t.u-tokyo.ac.jp\\
+\quad
+\textbf{ウェブサイト}: \url{https://matsunaga-takahiro.github.io}
+
+\section*{学歴}
+\textbf{Ph.D. in Engineering \hfill \textit{Since Oct, 2025}} \\
+\quad\quad
+Behavior in Networks Studies Unit (Supervisor: Eiji Hato)\\
+\quad\quad
+Department of Civil Engineering, the University of Tokyo \\
+
+\textbf{M.S. in Engineering (Outstanding Paper Award) \hfill \textit{Apr, 2024 -- Sep, 2025}} \\
+\quad\quad
+Behavior in Networks Studies Unit (Supervisor: Eiji Hato)\\
+\quad\quad
+Department of Civil Engineering, the University of Tokyo \\
+
+\textbf{B.S. in Engineering (Best Paper Award) \hfill \textit{Apr, 2020 -- Mar, 2024}} \\
+\quad\quad
+Behavior in Networks Studies Unit (Supervisor: Eiji Hato)\\
+\quad\quad
+Department of Civil Engineering, the University of Tokyo 
+
+\vspace{5mm}
+% \nocite{*}
+\printbibliography[filter=pre-dom, title={査読なし口頭発表}, resetnumbers=true]
+% \printbibliography[filter=journal-int,    title={Peer-Reviewed International Journal Papers},   resetnumbers=true]
+% \printbibliography[filter=journal-int-ur, title={査読付き国際論文誌（査読中）}, resetnumbers=true]
+% \printbibliography[filter=journal-dom,    title={Peer-Reviewed National Journal Papers (in Japanese)},  resetnumbers=true]
+% \printbibliography[filter=conf-intl,      title={Peer-Reviewed International Conferences},  resetnumbers=true]
+% \printbibliography[filter=conf-dom,       title={Peer-Reviewed National Conferences (in Japanese)},  resetnumbers=true]
+% \printbibliography[filter=pre-dom,        title={Oral Presentation without Review (in Japanese)},  resetnumbers=true]
+% \printbibliography[filter=grant, title={Grants}, resetnumbers=true]
+% \printbibliography[filter=award, title={Awards}, resetnumbers=true]
+\nocite{*}
+
+\printbibliography[filter=journal-int, title={査読付き国際論文誌}, resetnumbers=true]
+% English translations are omitted in the Japanese CV.
+\printbibliography[filter=journal-int-ur, title={Peer-Reviewed International Journal Papers (Under Review)},  resetnumbers=true]
+\printbibliography[filter=journal-dom, title={査読付き国内論文誌}, resetnumbers=true]
+\printbibliography[filter=conf-intl, title={査読付き国際会議}, resetnumbers=true]
+\printbibliography[filter=conf-dom, title={査読付き国内会議}, resetnumbers=true]
+\printbibliography[filter=grant, title={研究助成}, resetnumbers=true]
+\printbibliography[filter=award, title={受賞}, resetnumbers=true]
+\printbibliography[filter=fellowship, title={フェローシップ}, resetnumbers=true]
+\printbibliography[filter=other-output, title={その他の成果}, resetnumbers=true]
+
+
+\end{document}

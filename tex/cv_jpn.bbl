@@ -1,0 +1,924 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ydnt/global//global/global/global}
+    \entry{DC}{misc}{}{}
+      \list{organization}{1}{%
+        {Japan Society for the Promotion of Science}%
+      }
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{JSPS Research Fellow (DC1)}
+      \field{year}{Apr, 2026 -}
+      \true{nocite}
+      \keyw{fellowship}
+    \endentry
+    \entry{spring}{misc}{}{}
+      \list{organization}{1}{%
+        {The University of Tokyo, Fostering Advanced Human Resources to Green Transformation}%
+      }
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{SPRING GX (Support for doctoral student)}
+      \field{year}{Oct, 2025 -}
+      \true{nocite}
+      \keyw{fellowship}
+    \endentry
+    \entry{wings}{misc}{}{}
+      \list{organization}{1}{%
+        {The University of Tokyo, Institute of Gerontology}%
+      }
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{WINGS-GLAFS (Support for master and doctoral student)}
+      \field{year}{Oct, 2024 - Sep, 2025}
+      \true{nocite}
+      \keyw{fellowship}
+    \endentry
+    \entry{matsunaga_hato_2026_trb}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington, D.C., USA}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Transportation Research Board Annual Meeting (TRB 2025)}
+      \field{note}{Peer-reviewed}
+      \field{title}{Dynamic Congestion Control in Metropolitan Railways using Generative Language Models: Approach by Bid-free Reverse Auctions}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2026_trb' (../ref.bib): Invalid format 'Jan, 2026' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga2026metrica}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportmetrica A: Transport Science}
+      \field{title}{Individual activity sequence prediction from multi-day histories with a multi-stream transformer}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{1\bibrangedash 37}
+      \range{pages}{37}
+      \keyw{journal-int}
+    \endentry
+    \entry{matsunaga2026trc}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0968-090X}
+      \field{journaltitle}{Transportation Research Part C: Emerging Technologies}
+      \field{title}{Mean field dynamics for pedestrian interaction in quantized observation-based 3D route choice modeling}
+      \field{volume}{186}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{105608}
+      \range{pages}{1}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.trc.2026.105608
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0968090X26000963
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0968090X26000963
+      \endverb
+      \keyw{journal-int}
+    \endentry
+    \entry{matsunaga_hato_2026_heart}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Paris., France}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{European Association for Research in Transportation (hEART 2026)}
+      \field{note}{Peer-reviewed}
+      \field{title}{Partial Controllability in Mean Field Incentive Dynamics}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2026_heart' (../ref.bib): Invalid format 'Sep, 2026' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga2026cpij_en}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=df383c9a14fb1f28766d2b12a1077741}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Kosuke},
+           giveni={K\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{fullhash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{fullhashraw}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{bibnamehash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{authorbibnamehash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{authornamehash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{authorfullhash}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \strng{authorfullhashraw}{1f5eba444ed576dd672fa7ff77ad89c5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the City Planning Institute of Japan}
+      \field{number}{3}
+      \field{title}{Cumulative-participation lottery incentives for congestion control: A dynamic model and field experiment}
+      \field{volume}{61}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{1951\bibrangedash 1958}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.11361/journalcpij.61.1951
+      \endverb
+      \keyw{journal-jpn-en}
+    \endentry
+    \entry{yamamoto_matsunaga_hato_2026_jsce}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=9a0d2bcfd9eb446f916094b859df1be9}{%
+           family={航介},
+           familyi={航\bibinitperiod},
+           given={山本},
+           giveni={山\bibinitperiod}}}%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{fullhash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{fullhashraw}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{bibnamehash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{authorbibnamehash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{authornamehash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{authorfullhash}{c334d6cda75649a4c57ed991882d1e28}
+      \strng{authorfullhashraw}{c334d6cda75649a4c57ed991882d1e28}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{土木計画学研究発表会・秋大会}
+      \field{title}{ポイントインセンティブによる駅構内経路選択変化に関する実証分析--新宿駅乗換改札誘導実験を対象として―-}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+    \entry{hato2026modern_behavior_theory}{online}{}{}
+      \name{author}{6}{}{%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+        {{hash=bcb4c81de8869edafb5c3a0924ede39a}{%
+           family={大智},
+           familyi={大\bibinitperiod},
+           given={小川},
+           giveni={小\bibinitperiod}}}%
+        {{hash=673b1ae77a0e7430ccbff92313df45dc}{%
+           family={郁一},
+           familyi={郁\bibinitperiod},
+           given={古橋},
+           giveni={古\bibinitperiod}}}%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=e22d72f7e653713a74bbc4e91a5ac05c}{%
+           family={啓太},
+           familyi={啓\bibinitperiod},
+           given={今村},
+           giveni={今\bibinitperiod}}}%
+        {{hash=f974427128dfe8561ec2c05cf08e973c}{%
+           family={理帆},
+           familyi={理\bibinitperiod},
+           given={須賀},
+           giveni={須\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Behavior in Networks Studies Unit, The University of Tokyo}%
+      }
+      \strng{namehash}{c86897231a1dd120109224c72eb71cc4}
+      \strng{fullhash}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \strng{fullhashraw}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \strng{bibnamehash}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \strng{authorbibnamehash}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \strng{authornamehash}{c86897231a1dd120109224c72eb71cc4}
+      \strng{authorfullhash}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \strng{authorfullhashraw}{2500d8ce9b58fbd8daa0113696aea3cc}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{現代行動理論の基礎と応用}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://github.com/bin-utokyo/stone-ship
+      \endverb
+      \verb{url}
+      \verb https://github.com/bin-utokyo/stone-ship
+      \endverb
+      \keyw{other-output}
+    \endentry
+    \entry{matsunaga2026cpij}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9a0d2bcfd9eb446f916094b859df1be9}{%
+           family={航介},
+           familyi={航\bibinitperiod},
+           given={山本},
+           giveni={山\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{8add697089c6479a30a25ddf999cff03}
+      \strng{fullhash}{8add697089c6479a30a25ddf999cff03}
+      \strng{fullhashraw}{8add697089c6479a30a25ddf999cff03}
+      \strng{bibnamehash}{8add697089c6479a30a25ddf999cff03}
+      \strng{authorbibnamehash}{8add697089c6479a30a25ddf999cff03}
+      \strng{authornamehash}{8add697089c6479a30a25ddf999cff03}
+      \strng{authorfullhash}{8add697089c6479a30a25ddf999cff03}
+      \strng{authorfullhashraw}{8add697089c6479a30a25ddf999cff03}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{都市計画論文集}
+      \field{number}{3}
+      \field{title}{累積参加型抽選インセンティブに基づく混雑制御の動学的性質と実証分析}
+      \field{volume}{61}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{1951\bibrangedash 1958}
+      \range{pages}{8}
+      \keyw{journal-jpn}
+    \endentry
+    \entry{matsunaga_hato_2026_jsce}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{bibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorbibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authornamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{土木計画学研究発表会・春大会}
+      \field{title}{部分観測型交通需要の平均場制御--Causal Transformer による動学的選好の導入--}
+      \field{year}{2026}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+    \entry{matsunaga2025cpij_en}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=5bfc26f24114630f5e3e272e3ae595b7}{%
+           family={MATSUNAGA},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=723fc28af2325ab300e767695b23a1b5}{%
+           family={HATO},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{47bf6df643512d076235bab553a4ae51}
+      \strng{fullhash}{47bf6df643512d076235bab553a4ae51}
+      \strng{fullhashraw}{47bf6df643512d076235bab553a4ae51}
+      \strng{bibnamehash}{47bf6df643512d076235bab553a4ae51}
+      \strng{authorbibnamehash}{47bf6df643512d076235bab553a4ae51}
+      \strng{authornamehash}{47bf6df643512d076235bab553a4ae51}
+      \strng{authorfullhash}{47bf6df643512d076235bab553a4ae51}
+      \strng{authorfullhashraw}{47bf6df643512d076235bab553a4ae51}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the City Planning Institute of Japan}
+      \field{number}{3}
+      \field{title}{Prediction of Urban Activity Sequences with Language Models}
+      \field{volume}{60}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{1527\bibrangedash 1534}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.11361/journalcpij.60.1527
+      \endverb
+      \keyw{journal-jpn-en}
+    \endentry
+    \entry{matsunaga_hato_2025_hksts}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Hong Kong}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The 29th International Conference of Hong Kong Society for Transportation Studies (HKSTS 2025)}
+      \field{note}{Peer-reviewed, oral presentation}
+      \field{title}{Activity Generation using Panel Data of Day-to-day Activity-travel Pattern in Tokyo Metropolitan Area}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2025_hksts' (../ref.bib): Invalid format 'Dec, 2025' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga2025jsce}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{土木計画学研究発表会・秋大会}
+      \field{title}{Incentive Design for Congestion Control of Public Transport Demands based on Reverse Auction}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+    \entry{matsunaga_hato_2025_ped_presentation}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Prague, Czech Republic}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The 12th International Conference on Pedestrian and Evacuation Dynamics (PED 2025)}
+      \field{note}{Peer-reviewed, accepted, oral presentation}
+      \field{title}{Interaction of 3D pedestrian flow in a congested railway station: Structural estimation based on Mean Field Game theory}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2025_ped_presentation' (../ref.bib): Invalid format 'Sep, 2025' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga_award2025}{misc}{}{}
+      \list{organization}{1}{%
+        {The Department of Civil Engineering, The University of Tokyo}%
+      }
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Outstanding Master Thesis}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{award}
+    \endentry
+    \entry{jste_award2025}{misc}{}{}
+      \list{organization}{1}{%
+        {Japan Society of Traffic Engineers}%
+      }
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Outstanding Research Presentation}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{award}
+    \endentry
+    \entry{hksts_award2025}{misc}{}{}
+      \list{organization}{1}{%
+        {Hong Kong Society for Transportation Studies (HKSTS)}%
+      }
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Outstanding Student Paper Award (2nd Place)}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{award}
+    \endentry
+    \entry{matsunaga_hato_2025_jste_presentation}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{bibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorbibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authornamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{交通工学研究発表会}
+      \field{title}{複雑な day-to-day 活動動態学習に基づく首都圏アクティビティ生成モデル}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+    \entry{matsunaga2025cpij}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{bibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorbibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authornamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{都市計画論文集}
+      \field{number}{3}
+      \field{title}{言語生成モデルに基づく首都圏移動活動経路の予測}
+      \field{volume}{60}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{1527\bibrangedash 1534}
+      \range{pages}{8}
+      \keyw{journal-jpn}
+    \endentry
+    \entry{matsunaga2024cpij_en}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the City Planning Institute of Japan}
+      \field{number}{3}
+      \field{title}{Estimation of Indoor 3D Route Choice Model Considering Uncertainty of BLE Observation}
+      \field{volume}{59}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{1683\bibrangedash 1690}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.11361/journalcpij.59.1683
+      \endverb
+      \keyw{journal-jpn-en}
+    \endentry
+    \entry{matsunaga_hato_2024_hksts_presentation}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Hong Kong}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The 28th International Conference of Hong Kong Society for Transportation Studies (HKSTS 2024)}
+      \field{note}{Peer-reviewed, oral presentation}
+      \field{title}{Joint Estimation of Latent OD Matrix and 3D Route Choice Model Across Railway Station Boundaries based on Manifold Learning}
+      \field{year}{2024}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2024_hksts_presentation' (../ref.bib): Invalid format 'Dec, 2024' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga_hato_2024_itsc_presentation}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=463ed2a3d2d670232889d49d5a3e769d}{%
+           family={Matsunaga},
+           familyi={M\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bad6b8cfbba1cdd01a263b258e9d89be}{%
+           family={Hato},
+           familyi={H\bibinitperiod},
+           given={Eiji},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Edmonton, Canada}%
+      }
+      \strng{namehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{fullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{bibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorbibnamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authornamehash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhash}{8379f02eed74cf86a0ef499037ea0f07}
+      \strng{authorfullhashraw}{8379f02eed74cf86a0ef499037ea0f07}
+      \field{extraname}{10}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IEEE International Conference on Intelligent Transportation Systems (ITSC)}
+      \field{note}{Peer-reviewed, oral presentation}
+      \field{title}{Three-Dimensional Pedestrian Route Choice Model with Quantization of Observational Uncertainty}
+      \field{year}{2024}
+      \true{nocite}
+      \keyw{conference-international}
+      \warn{\item inproceedings entry 'matsunaga_hato_2024_itsc_presentation' (../ref.bib): Invalid format 'Sep, 2024' of date field 'date' - ignoring}
+    \endentry
+    \entry{matsunaga2024cpij}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{bibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorbibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authornamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{都市計画論文集}
+      \field{number}{3}
+      \field{title}{BLE観測の不確実性を考慮した屋内3次元経路選択モデルの推定}
+      \field{volume}{59}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{1683\bibrangedash 1690}
+      \range{pages}{8}
+      \keyw{journal-jpn}
+    \endentry
+    \entry{matsunaga_hato_2024_jsce}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{fullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{bibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorbibnamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authornamehash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhash}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \strng{authorfullhashraw}{0d6b6ebb7c760752df06e7f74b46b8b2}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{土木学会全国大会}
+      \field{title}{駅構内における三次元経路選択モデルの多様体推定}
+      \field{year}{2024}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+    \entry{matsunaga_award2023}{misc}{}{}
+      \list{organization}{1}{%
+        {The Department of Civil Engineering, The University of Tokyo}%
+      }
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Best Graduation Thesis (Dean's Award)}
+      \field{year}{2023}
+      \true{nocite}
+      \keyw{award}
+    \endentry
+    \entry{Suzuki2023ShibuyaSwitching}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=eaba82b087bf4ff9877c72fa2eebe1cd}{%
+           family={健史},
+           familyi={健\bibinitperiod},
+           given={鈴木},
+           giveni={鈴\bibinitperiod}}}%
+        {{hash=308c7db99e251a5edfdfb7e722a1bf32}{%
+           family={功次},
+           familyi={功\bibinitperiod},
+           given={齋藤},
+           giveni={齋\bibinitperiod}}}%
+        {{hash=25502cfe384cc6a66005c5500b6da925}{%
+           family={淳},
+           familyi={淳\bibinitperiod},
+           given={山﨑},
+           giveni={山\bibinitperiod}}}%
+        {{hash=b4ebfc5c28920f52c0ec9c51bb9577fd}{%
+           family={聖一朗},
+           familyi={聖\bibinitperiod},
+           given={本田},
+           giveni={本\bibinitperiod}}}%
+        {{hash=9cb2c3694b0b40a74cca04560d6f60e6}{%
+           family={英二},
+           familyi={英\bibinitperiod},
+           given={羽藤},
+           giveni={羽\bibinitperiod}}}%
+        {{hash=04aafcb04028d4fd4e0158c305c69912}{%
+           family={良治},
+           familyi={良\bibinitperiod},
+           given={石井},
+           giveni={石\bibinitperiod}}}%
+        {{hash=a9e8dc6d29089f3786189247f5e71947}{%
+           family={隆宏},
+           familyi={隆\bibinitperiod},
+           given={松永},
+           giveni={松\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d78072a096f7d6c08fcf6c49f183771}
+      \strng{fullhash}{039a8023f9938c7946c4abd4609b3a7b}
+      \strng{fullhashraw}{039a8023f9938c7946c4abd4609b3a7b}
+      \strng{bibnamehash}{039a8023f9938c7946c4abd4609b3a7b}
+      \strng{authorbibnamehash}{039a8023f9938c7946c4abd4609b3a7b}
+      \strng{authornamehash}{0d78072a096f7d6c08fcf6c49f183771}
+      \strng{authorfullhash}{039a8023f9938c7946c4abd4609b3a7b}
+      \strng{authorfullhashraw}{039a8023f9938c7946c4abd4609b3a7b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{土木計画学研究発表会・秋大会}
+      \field{title}{渋谷駅山手線線路切換工事時における多様な観測データを用いた行動変容の実態分析}
+      \field{year}{2023}
+      \true{nocite}
+      \keyw{presentation-domestic}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
